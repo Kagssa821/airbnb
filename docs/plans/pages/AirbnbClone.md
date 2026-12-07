@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 34
+revision: 35
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -25,20 +25,20 @@ open_questions: 0
   "locale": "en",
   "catalog": {
     "Navigation": {
-      "codeHash": "639a947252c6f5a3a2ee25e2206cdfc971d914f6725b5d4491aab6f579c32725",
-      "cssHash": "152f6cb3c3282d21f66b9aad6262de7c9ec4416939769c12f1cfcf85d83ec1af",
+      "codeHash": "d710056ad4ee3dc37354ac1a43ff9b7cac45a82f5126ca09cba8f32ce2019039",
+      "cssHash": "6ff835c05ac755e057c34a00b304c9f275227e3fd9eb226f1128a3086332187b",
       "dependencyHash": "01af1e3a769720470654971a23254ca50cabd5de38689438e626f12b3bc42011",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
     "Tabs": {
       "codeHash": "67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7",
-      "cssHash": "9897853ddc61439fa40e0b139b0216b9637642aa9e3f8fe1bc64cb81d7bcc3f6",
+      "cssHash": "572b88c529d186d2603186cfd9c58ce7398194a4b9f4a59f14aa155dac242264",
       "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
     "SearchBar": {
-      "codeHash": "19aaf93f9adbc780767d4ebd02f05c438ebd97396536855b666e7c2d1b467165",
-      "cssHash": "21e1f521be2dc82a65ab35683bc2b099c0425f618924d6d6ca246cc1050adc64",
+      "codeHash": "16229b4b72b4492527028251ba6b752829874f4b7822b8d46ea1fb061ee664fa",
+      "cssHash": "90cc01115aa7294eca4ebe2465c0c83d102bf1ed4f6e38dd485b4efff3d3df7f",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
@@ -50,7 +50,7 @@ open_questions: 0
     },
     "Tag": {
       "codeHash": "13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9",
-      "cssHash": "ef3aef53e175d684b81326cc5f05e3a6edcc194608d84b385fcd4e2ad46def6a",
+      "cssHash": "54a17567c085dcb5761a408645c7841cf41586bd09d065ba7d37e8688f7139ae",
       "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
