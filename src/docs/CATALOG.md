@@ -1,9 +1,9 @@
-<!-- @ds-generated 286da6caab258eff — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 6063831be3fa9645 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 46555e92b0b48148bd1029a396e3d97b7a5bb252a608210334565aecc53ca409; Tokens: c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149
+Schema: 1; Inventory: 1e2c32455f0de30b522decfa010607261f5ce786b4eca9a1ecb02434c6219eb4; Tokens: c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1201,9 +1201,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`, `src/lib/refs.ts`
 Role: (no role written)
 Import: `import { SearchBar } from "@/components/SearchBar"`
 Source: `src/components/SearchBar/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Changed since review: cssHash
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `whereLabel?: string`; default: `"Where"`
@@ -1216,8 +1216,8 @@ Behavior/structure/API: stale; Visual: stale
 
 Native attributes: `HTMLAttributes<HTMLDivElement>`. Not every event or ARIA attribute is listed here. Check the code or the review notes to see where they are passed.
 
-Review scope: `[]`
-Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Default; appearance:true, keyboard:true; ","reviewedAt":"2026-12-07T12:35:26.871Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=239-2833"}}`
+Review scope: `[{"props":{},"states":["default","focus"]}]`
+Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Default; appearance:true, keyboard:true; ","reviewedAt":"2026-12-07T13:13:06.189Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=239-2833"}}`
 Versions: `{"codeHash":"16229b4b72b4492527028251ba6b752829874f4b7822b8d46ea1fb061ee664fa","cssHash":"90cc01115aa7294eca4ebe2465c0c83d102bf1ed4f6e38dd485b4efff3d3df7f","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -1405,8 +1405,8 @@ Notes written in the code (not proof of review):
 > The arrow direction follows orientation (←→ when horizontal, ↑↓ when vertical).
 
 Review scope: `[{"props":{"variant":"line","size":"md","orientation":"horizontal"},"states":["default","hover","focus"]},{"props":{"variant":"contained","size":"md","orientation":"horizontal"},"states":["default","hover","focus"]},{"props":{"variant":"line","size":"sm","orientation":"horizontal"},"states":["default","hover","focus"]},{"props":{"variant":"contained","size":"sm","orientation":"horizontal"},"states":["default","hover","focus"]}]`
-Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Line, Contained, WithIcons, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T11:19:29.033Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"}}`
-Versions: `{"codeHash":"67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7","cssHash":"9897853ddc61439fa40e0b139b0216b9637642aa9e3f8fe1bc64cb81d7bcc3f6","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"}`
+Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Line, Contained, WithIcons, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T13:08:22.975Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"}}`
+Versions: `{"codeHash":"67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7","cssHash":"572b88c529d186d2603186cfd9c58ce7398194a4b9f4a59f14aa155dac242264","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Tag
@@ -1443,8 +1443,8 @@ Notes written in the code (not proof of review):
 > If selectable is true, the whole tag becomes a toggle button.
 
 Review scope: `[{"props":{"tone":"neutral","size":"md","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"info","size":"md","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"success","size":"md","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"warning","size":"md","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"danger","size":"md","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"neutral","size":"md","dismissible":true,"selectable":false,"selected":false},"states":["default","hover","focus"]},{"props":{"tone":"neutral","size":"sm","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"info","size":"sm","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"success","size":"sm","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"warning","size":"sm","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]},{"props":{"tone":"danger","size":"sm","dismissible":false,"selectable":false,"selected":false},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Neutral, Info, Success, Warning, Danger, Dismissible, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T11:24:17.344Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"}}`
-Versions: `{"codeHash":"13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9","cssHash":"ef3aef53e175d684b81326cc5f05e3a6edcc194608d84b385fcd4e2ad46def6a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"}`
+Review evidence: `{"reviewer":"Zoe Leung","evidenceId":"Storybook: Neutral, Info, Success, Warning, Danger, Dismissible, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T13:12:36.767Z","source":{"kind":"figma","ref":"https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"}}`
+Versions: `{"codeHash":"13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9","cssHash":"54a17567c085dcb5761a408645c7841cf41586bd09d065ba7d37e8688f7139ae","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Text

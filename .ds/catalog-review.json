@@ -208,7 +208,7 @@
         }
       ],
       "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
-      "reviewedAt": "2026-12-07T12:35:26.871Z",
+      "reviewedAt": "2026-12-07T13:13:06.189Z",
       "note": "",
       "checklist": [
         {
@@ -230,7 +230,7 @@
       "behavior": {
         "decision": "approved",
         "codeHash": "16229b4b72b4492527028251ba6b752829874f4b7822b8d46ea1fb061ee664fa",
-        "cssHash": "85c144f6f014564f0ccfe0b564e635b111b26ed3b21460e0c2db17900e8abb6a",
+        "cssHash": "90cc01115aa7294eca4ebe2465c0c83d102bf1ed4f6e38dd485b4efff3d3df7f",
         "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
       },
       "visual": {
@@ -852,7 +852,7 @@
         }
       ],
       "evidenceId": "Storybook: Line, Contained, WithIcons, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
-      "reviewedAt": "2026-12-07T11:19:29.033Z",
+      "reviewedAt": "2026-12-07T13:08:22.975Z",
       "note": "",
       "checklist": [
         {
@@ -936,7 +936,7 @@
       "behavior": {
         "decision": "approved",
         "codeHash": "67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7",
-        "cssHash": "9897853ddc61439fa40e0b139b0216b9637642aa9e3f8fe1bc64cb81d7bcc3f6",
+        "cssHash": "572b88c529d186d2603186cfd9c58ce7398194a4b9f4a59f14aa155dac242264",
         "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
       },
       "visual": {
@@ -1303,7 +1303,7 @@
         }
       ],
       "evidenceId": "Storybook: Neutral, Info, Success, Warning, Danger, Dismissible, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
-      "reviewedAt": "2026-12-07T11:24:17.344Z",
+      "reviewedAt": "2026-12-07T13:12:36.767Z",
       "note": "",
       "checklist": [
         {
@@ -1500,7 +1500,7 @@
       "behavior": {
         "decision": "approved",
         "codeHash": "13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9",
-        "cssHash": "ef3aef53e175d684b81326cc5f05e3a6edcc194608d84b385fcd4e2ad46def6a",
+        "cssHash": "54a17567c085dcb5761a408645c7841cf41586bd09d065ba7d37e8688f7139ae",
         "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
       },
       "visual": {
@@ -5166,6 +5166,571 @@
           "codeHash": "639a947252c6f5a3a2ee25e2206cdfc971d914f6725b5d4491aab6f579c32725",
           "cssHash": "152f6cb3c3282d21f66b9aad6262de7c9ec4416939769c12f1cfcf85d83ec1af",
           "dependencyHash": "01af1e3a769720470654971a23254ca50cabd5de38689438e626f12b3bc42011"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
+        }
+      }
+    },
+    {
+      "component": "Tabs",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Zoe Leung",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "line",
+              "size": "md",
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "contained",
+              "size": "md",
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "line",
+              "size": "sm",
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "contained",
+              "size": "sm",
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Line, Contained, WithIcons, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-07T11:19:29.033Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Line",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "line",
+              "size": "md",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Contained",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "contained",
+              "size": "md",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "WithIcons",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "line",
+              "size": "md",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "line",
+              "size": "sm",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "line",
+              "size": "md",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "contained",
+              "size": "sm",
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tabs\\Tabs.stories.tsx",
+            "props": {
+              "variant": "contained",
+              "size": "md",
+              "orientation": "horizontal"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7",
+          "cssHash": "9897853ddc61439fa40e0b139b0216b9637642aa9e3f8fe1bc64cb81d7bcc3f6",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
+        }
+      }
+    },
+    {
+      "component": "Tag",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Zoe Leung",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2358"
+        },
+        "scope": [
+          {
+            "props": {
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "info",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "success",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "warning",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "danger",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": true,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "tone": "neutral",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "info",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "success",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "warning",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          },
+          {
+            "props": {
+              "tone": "danger",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            },
+            "states": [
+              "default",
+              "static"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Neutral, Info, Success, Warning, Danger, Dismissible, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-07T11:24:17.344Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Neutral",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Info",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "info",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Success",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "success",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Warning",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "warning",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Danger",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "danger",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Dismissible",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": true,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "neutral",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "info",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "info",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "success",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "success",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "warning",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "warning",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "danger",
+              "size": "sm",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Tag\\Tag.stories.tsx",
+            "props": {
+              "tone": "danger",
+              "size": "md",
+              "dismissible": false,
+              "selectable": false,
+              "selected": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9",
+          "cssHash": "ef3aef53e175d684b81326cc5f05e3a6edcc194608d84b385fcd4e2ad46def6a",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
+        }
+      }
+    },
+    {
+      "component": "SearchBar",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Zoe Leung",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=239-2833"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+        "reviewedAt": "2026-12-07T12:35:26.871Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src\\components\\SearchBar\\SearchBar.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "16229b4b72b4492527028251ba6b752829874f4b7822b8d46ea1fb061ee664fa",
+          "cssHash": "85c144f6f014564f0ccfe0b564e635b111b26ed3b21460e0c2db17900e8abb6a",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
         },
         "visual": {
           "decision": "approved",

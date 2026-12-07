@@ -81,7 +81,10 @@
       "Bash(git checkout *)",
       "Bash(@echo *)",
       "Bash(git remote *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(certutil *)"
     ]
   },
   "hooks": {
