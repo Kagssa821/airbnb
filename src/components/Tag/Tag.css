@@ -31,17 +31,17 @@
 }
 
 .ds-tag--selectable:hover {
-  background: #F6D7DF;
+  background: var(--color-accent-01);
 }
 
 .ds-tag--selected {
-  background: #F6475F !important;
-  color: #FFFFFF !important;
-  border-color: #F6475F !important;
+  background: var(--color-primary-hover) !important;
+  color: var(--color-on-primary) !important;
+  border-color: var(--color-primary-hover) !important;
 }
 
 .ds-tag--selected:hover {
-  background: #F6475F !important;
+  background: var(--color-primary-hover) !important;
 }
 
 .ds-tag--info { background: var(--color-info); color: var(--color-on-primary); }

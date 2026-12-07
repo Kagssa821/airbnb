@@ -79,7 +79,9 @@
       "Bash(git show *)",
       "Bash(move *)",
       "Bash(git checkout *)",
-      "Bash(@echo *)"
+      "Bash(@echo *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   },
   "hooks": {
