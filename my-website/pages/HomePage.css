@@ -60,7 +60,7 @@
   position: relative;
   background-image: url("../../my-assets/images/herosection-background.jpg");
   background-size: cover;
-  background-position: center bottom;
+  background-position: center center;
   background-repeat: no-repeat;
   padding: 80px 48px;
   margin: 0 -48px;
